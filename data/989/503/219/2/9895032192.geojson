@@ -9,6 +9,18 @@
     "geom:bbox":"78.55282,42.45234,78.55282,42.45234",
     "geom:latitude":42.45234,
     "geom:longitude":78.55282,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Ak suu sanatorij",
+    "gn:country_code":"KG",
+    "gn:dem":2095,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLS",
+    "gn:geonameid":12718904,
+    "gn:latitude":42.45234,
+    "gn:longitude":78.55282,
+    "gn:modification_date":"2024-01-18",
+    "gn:name":"Ak suu sanatorij",
+    "gn:timezone":"Asia/Bishkek",
     "iso:country":"KG",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091691455 (Ak-Suu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12718904: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12718904"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032192,
-    "wof:lastmodified":1795735160,
+    "wof:lastmodified":1795932761,
     "wof:name":"Ak suu sanatorij",
     "wof:parent_id":1091691455,
     "wof:placetype":"locality",
